@@ -1,147 +1,86 @@
-# Hashir Sayed Aka Sayyedhash888
+# Hashir Sayed (`Sayyedhash888`)
 
-Applied AI & Data Science Student focused on building practical AI systems, agentic workflows, and efficient Small Language Model (SLM) infrastructure.
-
----
-
-## About Me
-
-- Building AI systems instead of AI wrappers.
-- Interested in LLMs, SLMs, agent architectures, AI security, and context optimization.
-- Passionate about open-source software and practical AI engineering.
-- Currently experimenting with local AI inference using Qwen 2.5.
+Applied AI Engineer & Data Science Student building multi-agent developer infrastructure, Model Context Protocol (MCP) bridges, and token-efficient Small Language Model (SLM) pipelines.
 
 ---
 
-## Current Focus
+## Focus Areas
 
-- Agentic AI
-- Small Language Models (SLMs)
-- AI Infrastructure
-- Local LLM Deployment
-- AI Security
-- Context Compression
-- Machine Learning
+- **Agentic Developer Tooling:** Multi-harness orchestration, MCP servers, and live browser-to-agent debugging bridges.
+- **Context & Token Optimization:** Append-only immutable history compression, PII redaction, and low-latency caching.
+- **Small Language Models (SLMs):** QLoRA fine-tuning, GGUF quantization, and CPU-constrained local code synthesis.
+- **Full-Stack Edge Systems:** Cloudflare Workers, Durable Objects, Next.js, TypeScript, and Python.
 
 ---
 
-# Featured Projects
+## Featured Projects
 
-## 🧹 Janitor AI
+### 📌 SiteNote
+**Collaborative Website Review Notebook & Live MCP Bridge**  
+🔗 [sitenote.dpdns.org](https://sitenote.dpdns.org)
 
-A BYOK multi-agent AI pipeline for optimizing AI context before sending it to downstream models.
-
-### Features
-
-- Context compression (up to ~85% token reduction)
-- Structured JSON conversion
-- PII redaction
-- Prompt injection mitigation
-- Human-in-the-loop approval
-- Three-agent architecture
-- Open Source
+An open-source visual feedback and debugging workspace built for developers, clients, and AI coding agents.
+- **Dual Modes:** **Zephyr** (client review mode) and **Slate** (solo Flight Deck workspace).
+- **Canvas & DOM Anchoring:** Freeform `tldraw`-style canvas annotations paired with live DOM-anchored markers.
+- **Agent-Native MCP Integration:** Standalone MCP server (`sitenote-mcp.cjs`) and cross-platform local bridges (Windows/macOS) that pipe visual UI feedback directly into AI coding harnesses.
+- **Edge Architecture:** Built with Next.js, TypeScript, IndexedDB, Clerk Auth, and Cloudflare Workers / Durable Objects (SQLite).
 
 ---
 
-## 🤖 Personal Small Language Model
+### ⚡ HIM+ & HIM+ Code
+**Open-Source Multi-Agent IDE & BYOK VS Code Extension**
 
-Training and experimenting with **Qwen 2.5 0.5B**
-
-Current areas of exploration:
-
-- Fine-tuning
-- Local inference
-- Prompt optimization
-- Deployment efficiency
+An AI-first development environment and VS Code extension designed to unify multiple agent harnesses without vendor lock-in.
+- **Multi-Harness Orchestration:** Unified interface supporting Hermes Agent, DeepSeek Harness, OpenCode, Cline, and Freebuff.
+- **Append-Only Context Compression:** Immutable compressed history blocks that drastically cut token burn across long multi-turn coding sessions.
+- **Local + Cloud BYOK:** Built-in Bring-Your-Own-Key routing and local Fill-in-the-Middle (FIM) autocomplete via Ollama.
 
 ---
 
-## 📄 Research
+### 🧹 Memory Janitor Agent
+**BYOK Multi-Agent Context Gateway & Security Filter**  
+🔗 [janitorai-beta.vercel.app](https://janitorai-beta.vercel.app)
 
-Author of a technical research paper on:
-
-> Small Language Model Integration and Performance Analysis
-
-Topics include:
-
-- Quantization
-- Context windows
-- KV Cache
-- Memory optimization
-- Deployment strategies
-- Edge AI
+A middleware pipeline that sanitizes, structures, and compresses conversation history before downstream LLM inference.
+- **Context Compression:** Achieves 85%–90% token reduction while preserving task state.
+- **Security & Control:** Real-time PII redaction, prompt injection safeguards, and Human-in-the-Loop (HITL) approval gates.
 
 ---
 
-## 🌐 AI Websites
+### 🧬 Harmonic (`HC`)
+**English-Like Educational Domain-Specific Language**  
+🔗 [sayyedhash888.github.io/Harmonic](https://sayyedhash888.github.io/Harmonic)
 
-Built and deployed multiple AI-enabled websites featuring:
-
-- Domain-specific AI assistants
-- Intelligent routing architecture
-- Portfolio knowledge agents
-- Client AI assistants
+A readable, beginner-friendly DSL that transpiles clean English-style syntax into **Rust, Python, JavaScript, Java, C++, C#, and C**.
 
 ---
 
-## 🐍 Python
+## Research & Publications
 
-Experience with
+1. **Strategic Architecture and Hardware Optimization of Small Language Models for Local Code Synthesis** *(Oct 2026)*  
+   📄 DOI: [`10.5281/zenodo.23409664`](https://doi.org/10.5281/zenodo.23409664)  
+   *Covers CPU-only local inference bottlenecks, FIM code completion, quantization trade-offs, and memory-constrained deployment.*
 
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Data Collection
-- Web Scraping
-- Machine Learning
-- Automation
+2. **Small Language Model (SLM) Integration and Performance Analysis** *(Jul 2026)*  
+   📄 DOI: [`10.5281/zenodo.21396947`](https://doi.org/10.5281/zenodo.21396947)  
+   *Covers QLoRA fine-tuning (`Qwen2.5-0.5B` / `H-Ai`), GGUF export, KV-cache behavior, and edge inference.*
 
 ---
 
 ## Tech Stack
 
-### Languages
-
-- Python
-- SQL
-- JavaScript
-- HTML
-- CSS
-
-### AI / ML
-
-- Scikit-learn
-- LLM Applications
-- Agentic AI
-- Prompt Engineering
-- Qwen
-- AI Automation
-
-### Tools
-
-- Git
-- GitHub
-- Render
-- GCP
-- VS Code
-- PyCharm
-
----
-
-## Current Goals
-
-- Build practical AI infrastructure.
-- Contribute to open source.
-- Improve local AI deployment.
-- Create efficient AI systems accessible to everyone.
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Rust, HTML/CSS |
+| **Frontend & Edge** | Next.js, Tailwind CSS, Cloudflare Workers, Durable Objects, Vercel, Netlify |
+| **AI & Agent Infra** | Model Context Protocol (MCP), Ollama, QLoRA, GGUF, Scikit-Learn, Pandas, NumPy |
+| **Databases & Auth** | SQLite, MySQL, Supabase, IndexedDB, Clerk |
+| **Tools & Workflows** | Git, GitHub, Docker/WSL2, PyCharm, JupyterLab, Obsidian |
 
 ---
 
 ## Philosophy
 
-> Build useful tools.
->
-> Measure everything.
->
-> Open-source what can help others.
+> Build useful infrastructure, not thin wrappers.  
+> Measure tokens, latency, and memory—never guess.  
+> Open-source tools that help other builders ship faster.
